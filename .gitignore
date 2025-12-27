@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+.venv/
+ENV/
+
+# Environment
+.env
+.env.local
+Groq_API_KEY.txt
+*API_KEY*
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Node
+node_modules/
+dist/
+.npm
+*.log
+
+# Build
+build/
+*.egg-info/
+
+# Temp files
+*.tmp
+*.temp
+temp/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Excel test files
+*.xlsx
+!test_*.xlsx
+
+# Claude
+.claude/
